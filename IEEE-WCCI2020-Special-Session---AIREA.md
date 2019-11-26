@@ -1,43 +1,57 @@
-IEEE WCCI2020 Special Session - AIREA
+### IEEE WCCI2020 Special Session - AI in Reliability Engineering and Applications (AIREA)
 
 wcci2020.org
 
-**1. Title for the Special Session**
+
+**1. Title:**
+
 AI in Reliability Engineering and Applications (AIREA)
 
-**2. Aims**
+**2. Aims:**
+
 Artificial intelligence (AI) makes a continuing major contribution to today’s global economy and future’s, it needs to address the challenge of producing more, while consuming less material, using less energy and creating less waste, which requires further investigation on its networking, increased flexibility, adapted structures, stronger links among research, innovation and industrial application. AI approaches are nature-inspired methods, which offer a wealth of ideas for complex problems solving. In the era of AI, AI is a way to program computers to learn from experience and improve their performance in a way that resembles how humans and animals learn tasks. As machine learning techniques become more common in everything from industrial applications, health care, finance to management.
 
 Reliability is the important characteristics of products to ensure their operational safety. With the decreasing complexity of the structure and working conditions, reliability analysis and optimization have been challenging tasks. AI is now a reasonable selection for the complicated reliability analysis and optimization problems.
 
 **3. Scope:**
+
 The special issue includes theoretical, numerical, and experimental contributions that describe original research results, innovative concepts that address all aspects of Reliability Engineering and Applications. 
 
 Potential topics include, but are not limited to:
+
 methods for reliability and probabilistic safety assessment; 
+
 model and parameter uncertainties; 
+
 aleatory and epistemic uncertainties, sensitivity analysis, data collection and analysis; 
+
 engineering judgement and expert opinions; 
+
 human reliability; test and maintenance policies; 
+
 models for ageing and life extension; 
+
 systems analysis of the impact of earthquakes, fires, tornadoes, winds, floods, etc.; 
+
 codes, standards and safety criteria; 
+
 operator decision support systems; 
+
 software reliability; 
+
 methods and applications of automatic fault detection and diagnosis; 
+
 dynamic reliability; 
+
 design and evaluation of man machine systems and human interfaces; 
+
 design innovation for safety and reliability; 
+
 safety culture; 
+
 accident investigation and management. 
 
-**4. Organiser**
-5 organisers 
-Professor Zhonglai Wang
-Dr Xianlin Ren, 
-Professor Genbao Zhang
-Dr Leo Chen
-Professor Shaomin Wu
+**4. Organisers**
 
 **_1)Professor Zhonglai Wang_**
 School of Mechatronics Engineering, University of Electronic Science and Technology of China, Chengdu, 611731, China. wzhonglai@uestc.edu.cn
@@ -65,7 +79,14 @@ Kent Business School, University of Kent, Canterbury, CT2 7FS. s.m.wu@kent.ac.uk
 Shaomin Wu is currently Programme Director for the MSc Business Analytics and coordinates the Student Implant Scheme. He received his PhD and MSc in Applied Statistics. Professor Wu serves on the editorial board of several journals, including IISE Transactions, Reliability Engineering and System Safety, and IMA Journal of Management Mathematics. He has co-chaired 3 international conferences, has been invited to act as scientific committee members by more than 18 international conferences has edited 3 special issues, has been invited to review research proposals for four countries, and has published over 60 papers in academic journals. Professor Wu has also won research funding from the EPSRC as the PI and a Co-I, respectively. He is currently undertaking a research project funded by the ESRC as a co-investigator.
 
 **5. A proposed timeline and schedule which includes:**
+
 15 Jan 2020      Paper Submission Deadline
+
 15 Mar 2020     Paper Acceptance Notification Date
+
 15 April 2020     Final Paper Submission and Early Registration Deadline
+
 19-24 July 2020   IEEE WCCI 2020, Glasgow, Scotland, UK
+
+***
+
