@@ -1,7 +1,6 @@
+IEEE WCCI2020 Special Session - AIREA
 
 wcci2020.org
-
-Special Session @ WCCI2020
 
 **1. Title for the Special Session**
 AI in Reliability Engineering and Applications (AIREA)
