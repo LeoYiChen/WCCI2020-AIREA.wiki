@@ -96,3 +96,15 @@ Shaomin Wu is currently Programme Director for the MSc Business Analytics and co
 Submissions to this Special Session should follow the same submission guidelines as other papers of WCCI 2020. For more information, please refer to the [WCCI2020](https://wcci2020.org/).
 
 ***
+
+![](https://github.com/LeoYiChen/WCCI2020-AIREA/blob/master/UoG.jpg)
+![](https://github.com/LeoYiChen/WCCI2020-AIREA/blob/master/49130017977_ae02cc573b_b.jpg)
+![](https://github.com/LeoYiChen/WCCI2020-AIREA/blob/master/Field%20behind%20Ratho%2C%20Scotland.jpg)
+![](https://github.com/LeoYiChen/WCCI2020-AIREA/blob/master/Glasgow%2C%20United%20Kingdom-%20subway.jpg)
+![](https://github.com/LeoYiChen/WCCI2020-AIREA/blob/master/Glenfinnan%20Viaduct%2C%20Scotland.jpg)
+![](https://github.com/LeoYiChen/WCCI2020-AIREA/blob/master/tumblr_peyzlrxnsn1vmobp0o1_1280.jpg)
+![](https://github.com/LeoYiChen/WCCI2020-AIREA/blob/master/tumblr_pfm3ngryqD1w7asx1_540.jpg)
+![](https://github.com/LeoYiChen/WCCI2020-AIREA/blob/master/tumblr_psdieapOdv1vvczb6o1_1280.jpg)
+![](https://github.com/LeoYiChen/WCCI2020-AIREA/blob/master/tumblr_pt9ag1Rrav1vvczb6o1_1280.jpg)
+![](https://github.com/LeoYiChen/WCCI2020-AIREA/blob/master/tumblr_pt9bkmpARP1rxcvjdo1_1280.jpg)
+![](https://github.com/LeoYiChen/WCCI2020-AIREA/blob/master/tumblr_ptadcai30t1rtx1blo1_640%20(1).jpg)
